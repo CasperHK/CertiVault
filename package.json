@@ -1,0 +1,25 @@
+{
+  "name": "certivault",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-shell": "^2.0.0",
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@unocss/reset": "^65.4.3",
+    "unocss": "^65.4.3",
+    "vite": "^6.0.3",
+    "vite-plugin-solid": "^2.11.0",
+    "typescript": "^5.7.2"
+  }
+}
