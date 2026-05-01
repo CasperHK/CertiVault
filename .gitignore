@@ -16,7 +16,8 @@ target/
 # RustRover
 #.idea/
 
-# Node / Vite
+# Tauri generated files
+src-tauri/gen/
 node_modules/
 dist/
 dist-ssr/
